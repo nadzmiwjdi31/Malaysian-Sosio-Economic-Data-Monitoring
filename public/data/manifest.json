@@ -1,0 +1,15 @@
+{
+ "files": {
+  "opendosm": {
+   "path": "opendosm.json",
+   "generatedAt": "2026-12-20T07:03:11Z",
+   "series": 179
+  },
+  "worldbank": {
+   "path": "worldbank.json",
+   "generatedAt": "2026-12-20T07:20:16Z",
+   "series": 150
+  }
+ },
+ "generatedAt": "2026-12-20T07:20:16Z"
+}

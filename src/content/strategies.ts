@@ -1,0 +1,46 @@
+export interface Strategy {
+  id: string; name: string; short: string; owner: string
+  period: string; status: 'Active — implementation' | 'Active — successor plan in effect' | 'Completed / superseded' | 'Status to verify'
+  sectors: string[]; intends: string; why: string; targets: string[]; implications: string; challenges: string
+  sources: { label: string; url: string }[]; verify: string
+}
+export const strategies: Strategy[] = [
+  { id: 'nimp', name: 'New Industrial Master Plan 2030', short: 'NIMP 2030', owner: 'Ministry of Investment, Trade and Industry (MITI)', period: 'Launched 2023; horizon 2030', status: 'Active — implementation',
+    sectors: ['Manufacturing', 'E&E', 'Digital', 'Energy transition'], intends: 'A mission-based industrial policy to raise manufacturing complexity, digitalise industry, advance net-zero and strengthen economic security.',
+    why: 'Move beyond assembly-oriented manufacturing toward higher value-added, more complex products in a fragmenting global trade environment.',
+    targets: ['Quantified GDP, wage and investment targets: to be transcribed from the official document (not yet verified here)'],
+    implications: 'Directs incentives and investment promotion; links to NSS, NETR and Ekonomi MADANI.', challenges: 'Execution across agencies; skills and wage upgrading; attracting anchor firms; measuring mission outcomes.',
+    sources: [{ label: 'NIMP 2030 portal', url: 'https://nimp2030.miti.gov.my/' }, { label: 'MITI', url: 'https://www.miti.gov.my/' }], verify: 'Transcribe targets and mission list from the official NIMP 2030 document.' },
+  { id: 'netr', name: 'National Energy Transition Roadmap', short: 'NETR', owner: 'Ministry of Economy with energy ministries', period: 'Launched 2023; horizon 2050', status: 'Active — implementation',
+    sectors: ['Energy', 'Utilities', 'Oil & gas', 'Manufacturing', 'Transport'], intends: 'Decarbonise the energy system through transition levers (e.g. renewables, energy efficiency, hydrogen, bioenergy, CCUS) toward net-zero ambitions.',
+    why: 'Climate commitments, export competitiveness under carbon-border measures, and diversification of the energy mix.',
+    targets: ['Renewable-energy capacity targets and flagship catalyst projects: to be transcribed from official source'], implications: 'Large investment pipeline; affects oil & gas revenue base, tariffs and industrial energy costs.',
+    challenges: 'Grid investment, financing, tariff reform, subsidy rationalisation, land and regulatory approvals.', sources: [{ label: 'Ministry of Economy', url: 'https://ekonomi.gov.my/' }], verify: 'Confirm targets, owner ministry after reorganisations and current status.' },
+  { id: 'madani', name: 'Ekonomi MADANI', short: 'Ekonomi MADANI', owner: 'Prime Minister\'s Department / Ministry of Economy', period: 'Announced 2023', status: 'Active — implementation',
+    sectors: ['Economy-wide'], intends: 'Overarching economic framework linking growth with sustainability, inclusiveness and household well-being.',
+    why: 'Address cost of living, income and structural reforms alongside growth.', targets: ['To be transcribed from official source'], implications: 'Frames fiscal consolidation, subsidy rationalisation and industrial policy.', challenges: 'Translating a framework into measurable outcomes; sequencing reform and cost-of-living relief.',
+    sources: [{ label: 'Ministry of Economy', url: 'https://ekonomi.gov.my/' }], verify: 'Confirm framework pillars and targets.' },
+  { id: 'rmk13', name: '13th Malaysia Plan (RMK13)', short: 'RMK13', owner: 'Ministry of Economy (Economic Planning Unit)', period: '2026–2030', status: 'Active — implementation',
+    sectors: ['Economy-wide'], intends: 'Five-year national development plan setting growth, fiscal, social and sectoral priorities.', why: 'Successor to the 12th Malaysia Plan (2021–2025).',
+    targets: ['Headline growth, fiscal and social targets: to be transcribed from the official document'], implications: 'Determines development expenditure allocation and policy direction through 2030.', challenges: 'Implementation capacity, fiscal space, mid-term review.',
+    sources: [{ label: 'Ministry of Economy', url: 'https://ekonomi.gov.my/' }], verify: 'Confirm period, targets and tabling date from the official document.' },
+  { id: 'nss', name: 'National Semiconductor Strategy', short: 'NSS', owner: 'MITI (with MIDA and related agencies)', period: 'Launched 2024', status: 'Active — implementation',
+    sectors: ['Semiconductors', 'E&E', 'Advanced manufacturing'], intends: 'Move Malaysia up the semiconductor value chain into IC design, advanced packaging and equipment, while building local champions and talent.',
+    why: 'Malaysia has long been strong in back-end assembly, test and packaging; global supply-chain realignment creates an opening to deepen capability.',
+    targets: ['Investment, fiscal-support and talent targets: to be transcribed from the official strategy'], implications: 'Incentives and talent programmes; exposure to global semiconductor cycle and US–China technology controls.',
+    challenges: 'Talent supply, upstream (design/front-end) capability, power and water supply, geopolitical alignment.', sources: [{ label: 'MITI', url: 'https://www.miti.gov.my/' }, { label: 'MIDA', url: 'https://www.mida.gov.my/' }], verify: 'Transcribe quantified targets from the official document.' },
+  { id: 'nairm', name: 'National AI Roadmap and related AI strategies', short: 'National AI', owner: 'Ministry of Digital / MOSTI; National AI Office', period: 'Roadmap 2021–2025; successor to verify', status: 'Status to verify',
+    sectors: ['Digital', 'Data centres', 'Services'], intends: 'Guide AI adoption, governance, talent and infrastructure.', why: 'Capture AI-related investment (including data centres) and raise productivity.',
+    targets: ['To be transcribed'], implications: 'Data-centre investment and power/water demand; digital skills.', challenges: 'Energy and water constraints; talent; governance and data protection.',
+    sources: [{ label: 'MOSTI', url: 'https://www.mosti.gov.my/' }], verify: 'Confirm current roadmap/action plan, owner agency and period.' },
+  { id: 'mydigital', name: 'Malaysia Digital Economy Blueprint (MyDIGITAL)', short: 'MyDIGITAL', owner: 'Economic Planning Unit / Malaysia Digital Economy Corporation', period: '2021–2030', status: 'Active — implementation',
+    sectors: ['Digital', 'Services', 'E-commerce'], intends: 'Accelerate digital transformation and the digital economy\'s contribution to GDP.', why: 'Digital competitiveness and inclusion.',
+    targets: ['Digital-economy GDP share and job-creation targets: to be transcribed from the blueprint'], implications: 'Underpins digital infrastructure (e.g. connectivity) and the digital-investment agenda.', challenges: 'Skills, SME adoption, regulation, rural connectivity.',
+    sources: [{ label: 'Economic Planning Unit', url: 'https://ekonomi.gov.my/' }], verify: 'Transcribe targets from the blueprint.' },
+  { id: 'nia', name: 'National Investment Aspirations (NIA)', short: 'NIA', owner: 'To verify', period: 'To verify', status: 'Status to verify',
+    sectors: [], intends: 'Not yet transcribed.', why: 'Not yet transcribed.', targets: ['Awaiting editorial verification against the official document'], implications: 'Awaiting verification.', challenges: 'Awaiting verification.',
+    sources: [{ label: 'MITI', url: 'https://www.miti.gov.my/' }, { label: 'MIDA', url: 'https://www.mida.gov.my/' }], verify: 'Entire record: locate the official document, owner and targets.' },
+  { id: 'rmk12', name: '12th Malaysia Plan (RMK12)', short: 'RMK12', owner: 'Ministry of Economy (Economic Planning Unit)', period: '2021–2025', status: 'Completed / superseded',
+    sectors: ['Economy-wide'], intends: 'Previous five-year national plan, superseded by RMK13.', why: 'Post-pandemic recovery and reform.', targets: ['See official document'], implications: 'Useful baseline for evaluating outcomes vs targets.', challenges: 'Outcome evaluation vs targets awaits data.',
+    sources: [{ label: 'Economic Planning Unit', url: 'https://ekonomi.gov.my/' }], verify: 'Add targets and outcomes.' },
+]
