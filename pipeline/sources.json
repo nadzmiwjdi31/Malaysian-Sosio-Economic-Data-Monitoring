@@ -1,0 +1,1303 @@
+{
+ "_comment": "Declarative source registry. Add a dataset here, run `npm run ingest`. 'verified:false' entries have NOT yet been checked against the live catalogue and are skipped unless --include-unverified is passed.",
+ "worldbank": {
+  "country": "MYS",
+  "compare_countries": [
+   "SGP",
+   "IDN",
+   "THA",
+   "VNM",
+   "PHL",
+   "CHN",
+   "KOR",
+   "IND"
+  ],
+  "source": {
+   "name": "World Bank \u2014 World Development Indicators",
+   "url": "https://databank.worldbank.org/source/world-development-indicators",
+   "api": "https://api.worldbank.org/v2/"
+  },
+  "indicators": [
+   {
+    "code": "NY.GDP.MKTP.KD.ZG",
+    "title": "Real GDP growth",
+    "unit": "% (annual)",
+    "measure": "Real (constant prices)",
+    "change_basis": "Annual % change",
+    "status": "actual",
+    "compare": true,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GDP.MKTP.CN",
+    "title": "GDP, nominal",
+    "unit": "RM (current prices)",
+    "measure": "Nominal (current prices)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GDP.MKTP.KN",
+    "title": "GDP, real",
+    "unit": "RM (constant LCU)",
+    "measure": "Real (constant prices)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GDP.MKTP.CD",
+    "title": "GDP, nominal",
+    "unit": "US$ (current)",
+    "measure": "Nominal (current prices)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": true,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GDP.PCAP.CN",
+    "title": "GDP per capita, nominal",
+    "unit": "RM (current)",
+    "measure": "Nominal (current prices)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GDP.PCAP.CD",
+    "title": "GDP per capita, nominal",
+    "unit": "US$ (current)",
+    "measure": "Nominal (current prices)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": true,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GDP.PCAP.KD.ZG",
+    "title": "GDP per capita growth",
+    "unit": "% (annual)",
+    "measure": "Real (constant prices)",
+    "change_basis": "Annual % change",
+    "status": "actual",
+    "compare": true,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GNP.PCAP.CN",
+    "title": "GNI per capita",
+    "unit": "RM (current)",
+    "measure": "Nominal (current prices)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NY.GNP.PCAP.CD",
+    "title": "GNI per capita, Atlas method",
+    "unit": "US$ (current)",
+    "measure": "Nominal (Atlas method)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": true,
+    "section": "macro"
+   },
+   {
+    "code": "NV.SRV.TOTL.ZS",
+    "title": "Services, value added",
+    "unit": "% of GDP",
+    "measure": "Share of GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NV.IND.MANF.ZS",
+    "title": "Manufacturing, value added",
+    "unit": "% of GDP",
+    "measure": "Share of GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NV.IND.TOTL.ZS",
+    "title": "Industry incl. mining & construction, value added",
+    "unit": "% of GDP",
+    "measure": "Share of GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NV.AGR.TOTL.ZS",
+    "title": "Agriculture, forestry & fishing, value added",
+    "unit": "% of GDP",
+    "measure": "Share of GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NE.CON.PRVT.ZS",
+    "title": "Household final consumption",
+    "unit": "% of GDP",
+    "measure": "Share of GDP (expenditure)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NE.CON.GOVT.ZS",
+    "title": "Government final consumption",
+    "unit": "% of GDP",
+    "measure": "Share of GDP (expenditure)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NE.GDI.FTOT.ZS",
+    "title": "Gross fixed capital formation",
+    "unit": "% of GDP",
+    "measure": "Share of GDP (expenditure)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NE.GDI.TOTL.ZS",
+    "title": "Gross capital formation",
+    "unit": "% of GDP",
+    "measure": "Share of GDP (expenditure)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "investment"
+   },
+   {
+    "code": "NE.RSB.GNFS.ZS",
+    "title": "External balance on goods & services (net exports)",
+    "unit": "% of GDP",
+    "measure": "Share of GDP (expenditure)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "macro"
+   },
+   {
+    "code": "NE.CON.PRVT.PC.KD.ZG",
+    "title": "Household consumption per capita growth",
+    "unit": "% (annual)",
+    "measure": "Real (constant prices)",
+    "change_basis": "Annual % change",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "FP.CPI.TOTL.ZG",
+    "title": "Inflation, consumer prices",
+    "unit": "% (annual)",
+    "measure": "CPI",
+    "change_basis": "Annual % change",
+    "status": "actual",
+    "compare": true,
+    "section": "monetary"
+   },
+   {
+    "code": "SL.UEM.TOTL.ZS",
+    "title": "Unemployment rate (ILO modelled)",
+    "unit": "% of labour force",
+    "measure": "Modelled estimate",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": true,
+    "section": "labour"
+   },
+   {
+    "code": "SL.UEM.1524.ZS",
+    "title": "Youth unemployment, 15-24 (ILO modelled)",
+    "unit": "% of youth labour force",
+    "measure": "Modelled estimate",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": false,
+    "section": "labour"
+   },
+   {
+    "code": "SL.TLF.CACT.ZS",
+    "title": "Labour force participation rate, 15+ (ILO modelled)",
+    "unit": "% of population 15+",
+    "measure": "Modelled estimate",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": true,
+    "section": "labour"
+   },
+   {
+    "code": "SL.TLF.CACT.FE.ZS",
+    "title": "Female labour force participation, 15+ (ILO modelled)",
+    "unit": "% of female pop. 15+",
+    "measure": "Modelled estimate",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SL.AGR.EMPL.ZS",
+    "title": "Employment in agriculture (ILO modelled)",
+    "unit": "% of employment",
+    "measure": "Modelled estimate",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": false,
+    "section": "labour"
+   },
+   {
+    "code": "SL.IND.EMPL.ZS",
+    "title": "Employment in industry (ILO modelled)",
+    "unit": "% of employment",
+    "measure": "Modelled estimate",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": false,
+    "section": "labour"
+   },
+   {
+    "code": "SL.SRV.EMPL.ZS",
+    "title": "Employment in services (ILO modelled)",
+    "unit": "% of employment",
+    "measure": "Modelled estimate",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": false,
+    "section": "labour"
+   },
+   {
+    "code": "SL.GDP.PCAP.EM.KD",
+    "title": "Labour productivity (GDP per person employed)",
+    "unit": "constant 2021 PPP US$",
+    "measure": "Real, PPP",
+    "change_basis": "Level",
+    "status": "estimate",
+    "compare": false,
+    "section": "labour"
+   },
+   {
+    "code": "PA.NUS.FCRF",
+    "title": "Official exchange rate (period average)",
+    "unit": "MYR per US$",
+    "measure": "Nominal",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "monetary"
+   },
+   {
+    "code": "FR.INR.LEND",
+    "title": "Lending interest rate",
+    "unit": "%",
+    "measure": "Nominal",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "monetary"
+   },
+   {
+    "code": "FR.INR.RINR",
+    "title": "Real interest rate",
+    "unit": "%",
+    "measure": "Real",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "monetary"
+   },
+   {
+    "code": "FS.AST.PRVT.GD.ZS",
+    "title": "Domestic credit to private sector",
+    "unit": "% of GDP",
+    "measure": "Stock / GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "monetary"
+   },
+   {
+    "code": "FM.LBL.BMNY.GD.ZS",
+    "title": "Broad money",
+    "unit": "% of GDP",
+    "measure": "Stock / GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "monetary"
+   },
+   {
+    "code": "FI.RES.TOTL.CD",
+    "title": "Total reserves incl. gold",
+    "unit": "US$ (current)",
+    "measure": "Stock",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "monetary"
+   },
+   {
+    "code": "BN.CAB.XOKA.GD.ZS",
+    "title": "Current account balance",
+    "unit": "% of GDP",
+    "measure": "Balance of payments",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "trade"
+   },
+   {
+    "code": "NE.EXP.GNFS.CD",
+    "title": "Exports of goods & services",
+    "unit": "US$ (current)",
+    "measure": "Nominal",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "trade"
+   },
+   {
+    "code": "NE.IMP.GNFS.CD",
+    "title": "Imports of goods & services",
+    "unit": "US$ (current)",
+    "measure": "Nominal",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "trade"
+   },
+   {
+    "code": "NE.EXP.GNFS.KD.ZG",
+    "title": "Export volume growth",
+    "unit": "% (annual)",
+    "measure": "Real (constant prices)",
+    "change_basis": "Annual % change",
+    "status": "actual",
+    "compare": false,
+    "section": "trade"
+   },
+   {
+    "code": "NE.IMP.GNFS.KD.ZG",
+    "title": "Import volume growth",
+    "unit": "% (annual)",
+    "measure": "Real (constant prices)",
+    "change_basis": "Annual % change",
+    "status": "actual",
+    "compare": false,
+    "section": "trade"
+   },
+   {
+    "code": "NE.TRD.GNFS.ZS",
+    "title": "Trade (exports + imports)",
+    "unit": "% of GDP",
+    "measure": "Share of GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": true,
+    "section": "trade"
+   },
+   {
+    "code": "NE.EXP.GNFS.ZS",
+    "title": "Exports of goods & services",
+    "unit": "% of GDP",
+    "measure": "Share of GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "trade"
+   },
+   {
+    "code": "NE.IMP.GNFS.ZS",
+    "title": "Imports of goods & services",
+    "unit": "% of GDP",
+    "measure": "Share of GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "trade"
+   },
+   {
+    "code": "BX.KLT.DINV.CD.WD",
+    "title": "FDI, net inflows",
+    "unit": "US$ (current)",
+    "measure": "Balance of payments (realised)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": true,
+    "section": "investment"
+   },
+   {
+    "code": "BX.KLT.DINV.WD.GD.ZS",
+    "title": "FDI, net inflows",
+    "unit": "% of GDP",
+    "measure": "Balance of payments (realised)",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": true,
+    "section": "investment"
+   },
+   {
+    "code": "GC.DOD.TOTL.GD.ZS",
+    "title": "Central government debt",
+    "unit": "% of GDP",
+    "measure": "Stock / GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "fiscal"
+   },
+   {
+    "code": "GC.NLD.TOTL.GD.ZS",
+    "title": "Net lending / borrowing (fiscal balance)",
+    "unit": "% of GDP",
+    "measure": "Flow / GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "fiscal"
+   },
+   {
+    "code": "GC.REV.XGRT.GD.ZS",
+    "title": "Government revenue excl. grants",
+    "unit": "% of GDP",
+    "measure": "Flow / GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "fiscal"
+   },
+   {
+    "code": "GC.XPN.TOTL.GD.ZS",
+    "title": "Government expense",
+    "unit": "% of GDP",
+    "measure": "Flow / GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "fiscal"
+   },
+   {
+    "code": "GC.TAX.TOTL.GD.ZS",
+    "title": "Tax revenue",
+    "unit": "% of GDP",
+    "measure": "Flow / GDP",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "fiscal"
+   },
+   {
+    "code": "GC.XPN.INTP.ZS",
+    "title": "Interest payments",
+    "unit": "% of expense",
+    "measure": "Share of expense",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "fiscal"
+   },
+   {
+    "code": "GC.XPN.TRFT.ZS",
+    "title": "Subsidies and other transfers",
+    "unit": "% of expense",
+    "measure": "Share of expense",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "fiscal"
+   },
+   {
+    "code": "SI.POV.GINI",
+    "title": "Gini index",
+    "unit": "index 0-100",
+    "measure": "Survey-based",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SI.POV.NAHC",
+    "title": "Poverty headcount at national poverty line",
+    "unit": "% of population",
+    "measure": "Survey-based",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SI.DST.FRST.20",
+    "title": "Income share held by lowest 20%",
+    "unit": "% of income",
+    "measure": "Survey-based",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SI.DST.05TH.20",
+    "title": "Income share held by highest 20%",
+    "unit": "% of income",
+    "measure": "Survey-based",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SP.DYN.LE00.IN",
+    "title": "Life expectancy at birth",
+    "unit": "years",
+    "measure": "Estimate",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "IT.NET.USER.ZS",
+    "title": "Individuals using the Internet",
+    "unit": "% of population",
+    "measure": "Survey/administrative",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SE.TER.ENRR",
+    "title": "Tertiary gross enrolment ratio",
+    "unit": "% gross",
+    "measure": "Administrative",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SE.SEC.ENRR",
+    "title": "Secondary gross enrolment ratio",
+    "unit": "% gross",
+    "measure": "Administrative",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SE.ENR.PRSC.FM.ZS",
+    "title": "Gender parity index, primary+secondary enrolment",
+    "unit": "ratio (F/M)",
+    "measure": "Administrative",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SH.XPD.CHEX.GD.ZS",
+    "title": "Current health expenditure",
+    "unit": "% of GDP",
+    "measure": "Estimate",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   },
+   {
+    "code": "SP.POP.TOTL",
+    "title": "Population, total",
+    "unit": "persons",
+    "measure": "Estimate",
+    "change_basis": "Level",
+    "status": "actual",
+    "compare": false,
+    "section": "social"
+   }
+  ]
+ },
+ "opendosm": [
+  {
+   "id": "dosm.gdp_real",
+   "catalogue_id": "gdp_qtr_real",
+   "verified": true,
+   "frequency": "quarterly",
+   "period_field": "date",
+   "section": "macro",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/gdp_qtr_real",
+    "dataset": "gdp_qtr_real"
+   },
+   "outputs": [
+    {
+     "id": "dosm.gdp_real.yoy",
+     "title": "Real GDP growth",
+     "unit": "% (y/y)",
+     "measure": "Real (constant 2015 prices)",
+     "change_basis": "Year-on-year % change",
+     "value_field": "value",
+     "where": {
+      "series": "growth_yoy"
+     }
+    },
+    {
+     "id": "dosm.gdp_real.abs",
+     "title": "Real GDP",
+     "unit": "RM million",
+     "measure": "Real (constant 2015 prices)",
+     "change_basis": "Level",
+     "value_field": "value",
+     "where": {
+      "series": "abs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dosm.gdp_real_sa",
+   "catalogue_id": "gdp_qtr_real_sa",
+   "verified": true,
+   "frequency": "quarterly",
+   "period_field": "date",
+   "section": "macro",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/gdp_qtr_real_sa",
+    "dataset": "gdp_qtr_real_sa"
+   },
+   "outputs": [
+    {
+     "id": "dosm.gdp_real.qoq_sa",
+     "title": "Real GDP growth (seasonally adjusted)",
+     "unit": "% (q/q)",
+     "measure": "Real (constant 2015 prices), seasonally adjusted",
+     "change_basis": "Quarter-on-quarter % change",
+     "value_field": "value",
+     "where": {
+      "series": "growth_qoq"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dosm.gdp_nominal",
+   "catalogue_id": "gdp_qtr_nominal",
+   "verified": true,
+   "frequency": "quarterly",
+   "period_field": "date",
+   "section": "macro",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/gdp_qtr_nominal",
+    "dataset": "gdp_qtr_nominal"
+   },
+   "outputs": [
+    {
+     "id": "dosm.gdp_nominal.abs",
+     "title": "Nominal GDP",
+     "unit": "RM million",
+     "measure": "Nominal (current prices)",
+     "change_basis": "Level",
+     "value_field": "value",
+     "where": {
+      "series": "abs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dosm.gdp_supply",
+   "catalogue_id": "gdp_qtr_real_supply",
+   "verified": true,
+   "frequency": "quarterly",
+   "period_field": "date",
+   "section": "macro",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/gdp_qtr_real_supply",
+    "dataset": "gdp_qtr_real_supply"
+   },
+   "outputs": [
+    {
+     "id": "dosm.gdp_sector.yoy",
+     "title": "Real value added growth",
+     "unit": "% (y/y)",
+     "measure": "Real (constant 2015 prices)",
+     "change_basis": "Year-on-year % change",
+     "value_field": "value",
+     "where": {
+      "series": "growth_yoy"
+     }
+    },
+    {
+     "id": "dosm.gdp_sector.abs",
+     "title": "Real value added",
+     "unit": "RM million",
+     "measure": "Real (constant 2015 prices)",
+     "change_basis": "Level",
+     "value_field": "value",
+     "where": {
+      "series": "abs"
+     }
+    }
+   ],
+   "split_field": "sector",
+   "labels": {
+    "p0": "GDP (total)",
+    "p1": "Agriculture",
+    "p2": "Mining & quarrying",
+    "p3": "Manufacturing",
+    "p4": "Construction",
+    "p5": "Services",
+    "p6": "Import duties"
+   },
+   "notes": "Sector codes p0\u2013p6 are labelled by structure (p1\u2013p6 sum to p0; shares match Malaysia's known GDP structure). Confirm labels against the OpenDOSM data dictionary."
+  },
+  {
+   "id": "dosm.gdp_demand",
+   "catalogue_id": "gdp_qtr_real_demand",
+   "verified": true,
+   "frequency": "quarterly",
+   "period_field": "date",
+   "section": "macro",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/gdp_qtr_real_demand",
+    "dataset": "gdp_qtr_real_demand"
+   },
+   "outputs": [
+    {
+     "id": "dosm.gdp_demand.yoy",
+     "title": "Real expenditure growth",
+     "unit": "% (y/y)",
+     "measure": "Real (constant 2015 prices)",
+     "change_basis": "Year-on-year % change",
+     "value_field": "value",
+     "where": {
+      "series": "growth_yoy"
+     }
+    },
+    {
+     "id": "dosm.gdp_demand.abs",
+     "title": "Real expenditure",
+     "unit": "RM million",
+     "measure": "Real (constant 2015 prices)",
+     "change_basis": "Level",
+     "value_field": "value",
+     "where": {
+      "series": "abs"
+     }
+    }
+   ],
+   "split_field": "type",
+   "labels": {
+    "e0": "GDP (total)",
+    "e1": "Private consumption",
+    "e2": "Government consumption",
+    "e3": "Gross fixed capital formation",
+    "e4": "Change in inventories",
+    "e5": "Exports of goods & services",
+    "e6": "Imports of goods & services"
+   },
+   "notes": "Expenditure codes e0\u2013e6 labelled by structure (e1+e2+e3+e4+e5\u2212e6 = e0). Confirm against the OpenDOSM data dictionary."
+  },
+  {
+   "id": "dosm.cpi",
+   "catalogue_id": "cpi_headline",
+   "verified": true,
+   "frequency": "monthly",
+   "period_field": "date",
+   "section": "monetary",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/cpi_headline",
+    "dataset": "cpi_headline"
+   },
+   "outputs": [
+    {
+     "id": "dosm.cpi.index",
+     "title": "Consumer Price Index (headline)",
+     "unit": "index",
+     "measure": "CPI (index, DOSM base year)",
+     "change_basis": "Level",
+     "value_field": "index",
+     "where": {
+      "division": "overall"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dosm.cpi_infl",
+   "catalogue_id": "cpi_headline_inflation",
+   "verified": true,
+   "frequency": "monthly",
+   "period_field": "date",
+   "section": "monetary",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/cpi_headline_inflation",
+    "dataset": "cpi_headline_inflation"
+   },
+   "outputs": [
+    {
+     "id": "dosm.cpi.yoy",
+     "title": "Inflation, headline CPI",
+     "unit": "% (y/y)",
+     "measure": "CPI",
+     "change_basis": "Year-on-year % change",
+     "value_field": "inflation_yoy",
+     "where": {
+      "division": "overall"
+     }
+    },
+    {
+     "id": "dosm.cpi.mom",
+     "title": "Inflation, headline CPI",
+     "unit": "% (m/m)",
+     "measure": "CPI",
+     "change_basis": "Month-on-month % change",
+     "value_field": "inflation_mom",
+     "where": {
+      "division": "overall"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dosm.lfs",
+   "catalogue_id": "lfs_month",
+   "verified": true,
+   "frequency": "monthly",
+   "period_field": "date",
+   "section": "labour",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/lfs_month",
+    "dataset": "lfs_month"
+   },
+   "outputs": [
+    {
+     "id": "dosm.lfs.u_rate",
+     "title": "Unemployment rate",
+     "unit": "% of labour force",
+     "measure": "Labour Force Survey",
+     "change_basis": "Level",
+     "value_field": "u_rate"
+    },
+    {
+     "id": "dosm.lfs.p_rate",
+     "title": "Labour force participation rate",
+     "unit": "% of working-age population",
+     "measure": "Labour Force Survey",
+     "change_basis": "Level",
+     "value_field": "p_rate"
+    }
+   ]
+  },
+  {
+   "id": "dosm.lfs_youth",
+   "catalogue_id": "lfs_month_youth",
+   "verified": true,
+   "frequency": "monthly",
+   "period_field": "date",
+   "section": "labour",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/lfs_month_youth",
+    "dataset": "lfs_month_youth"
+   },
+   "outputs": [
+    {
+     "id": "dosm.lfs.youth_u_rate",
+     "title": "Youth unemployment rate (15\u201324)",
+     "unit": "% of youth labour force",
+     "measure": "Labour Force Survey",
+     "change_basis": "Level",
+     "value_field": "u_rate_15_24"
+    }
+   ]
+  },
+  {
+   "id": "dosm.trade",
+   "catalogue_id": "trade_sitc_1d",
+   "verified": true,
+   "frequency": "monthly",
+   "period_field": "date",
+   "section": "trade",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/trade_sitc_1d",
+    "dataset": "trade_sitc_1d"
+   },
+   "outputs": [
+    {
+     "id": "dosm.trade.exports",
+     "title": "Exports (customs basis)",
+     "unit": "RM",
+     "measure": "Nominal, customs basis",
+     "change_basis": "Level",
+     "value_field": "exports"
+    },
+    {
+     "id": "dosm.trade.imports",
+     "title": "Imports (customs basis)",
+     "unit": "RM",
+     "measure": "Nominal, customs basis",
+     "change_basis": "Level",
+     "value_field": "imports"
+    }
+   ],
+   "split_field": "section",
+   "labels": {
+    "overall": "All commodities",
+    "0": "Food & live animals",
+    "1": "Beverages & tobacco",
+    "2": "Crude materials, inedible",
+    "3": "Mineral fuels, lubricants",
+    "4": "Animal & vegetable oils, fats (incl. palm oil)",
+    "5": "Chemicals",
+    "6": "Manufactured goods classified by material",
+    "7": "Machinery & transport equipment (incl. E&E)",
+    "8": "Miscellaneous manufactured articles",
+    "9": "Other commodities & transactions"
+   },
+   "notes": "SITC Rev. 4 one-digit sections; 'overall' is total merchandise trade."
+  },
+  {
+   "id": "dosm.hh_income",
+   "catalogue_id": "hh_income",
+   "verified": true,
+   "frequency": "annual",
+   "period_field": "date",
+   "section": "social",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/hh_income",
+    "dataset": "hh_income"
+   },
+   "outputs": [
+    {
+     "id": "dosm.hh_income.median",
+     "title": "Median household income",
+     "unit": "RM per month",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "income_median"
+    },
+    {
+     "id": "dosm.hh_income.mean",
+     "title": "Mean household income",
+     "unit": "RM per month",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "income_mean"
+    }
+   ],
+   "notes": "Survey years only (irregular intervals)."
+  },
+  {
+   "id": "dosm.hh_poverty",
+   "catalogue_id": "hh_poverty",
+   "verified": true,
+   "frequency": "annual",
+   "period_field": "date",
+   "section": "social",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/hh_poverty",
+    "dataset": "hh_poverty"
+   },
+   "outputs": [
+    {
+     "id": "dosm.hh_poverty.absolute",
+     "title": "Absolute poverty rate",
+     "unit": "% of households",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "poverty_absolute"
+    },
+    {
+     "id": "dosm.hh_poverty.hardcore",
+     "title": "Hardcore poverty rate",
+     "unit": "% of households",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "poverty_hardcore"
+    },
+    {
+     "id": "dosm.hh_poverty.relative",
+     "title": "Relative poverty rate",
+     "unit": "% of households",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "poverty_relative"
+    }
+   ],
+   "notes": "Survey years only. Methodology changed over time; see DOSM notes."
+  },
+  {
+   "id": "dosm.hh_ineq",
+   "catalogue_id": "hh_inequality",
+   "verified": true,
+   "frequency": "annual",
+   "period_field": "date",
+   "section": "social",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/hh_inequality",
+    "dataset": "hh_inequality"
+   },
+   "outputs": [
+    {
+     "id": "dosm.hh_gini",
+     "title": "Gini coefficient",
+     "unit": "index 0\u20131",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "gini"
+    }
+   ],
+   "notes": "0\u20131 scale (the World Bank series uses 0\u2013100)."
+  },
+  {
+   "id": "dosm.wages",
+   "catalogue_id": "wages_sector",
+   "verified": true,
+   "frequency": "annual",
+   "period_field": "date",
+   "section": "labour",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/wages_sector",
+    "dataset": "wages_sector"
+   },
+   "outputs": [
+    {
+     "id": "dosm.wages.median",
+     "title": "Median monthly wages",
+     "unit": "RM per month",
+     "measure": "Salaries & wages survey",
+     "change_basis": "Level",
+     "value_field": "wages_median",
+     "where": {
+      "sector": "overall",
+      "sex": "both"
+     }
+    },
+    {
+     "id": "dosm.wages.mean",
+     "title": "Mean monthly wages",
+     "unit": "RM per month",
+     "measure": "Salaries & wages survey",
+     "change_basis": "Level",
+     "value_field": "wages_mean",
+     "where": {
+      "sector": "overall",
+      "sex": "both"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dosm.hh_income_state",
+   "catalogue_id": "hh_income_state",
+   "verified": true,
+   "frequency": "annual",
+   "period_field": "date",
+   "section": "social",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/hh_income_state",
+    "dataset": "hh_income_state"
+   },
+   "outputs": [
+    {
+     "id": "dosm.state.income_median",
+     "title": "Median household income",
+     "unit": "RM per month",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "income_median"
+    },
+    {
+     "id": "dosm.state.income_mean",
+     "title": "Mean household income",
+     "unit": "RM per month",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "income_mean"
+    }
+   ],
+   "split_field": "state"
+  },
+  {
+   "id": "dosm.hh_poverty_state",
+   "catalogue_id": "hh_poverty_state",
+   "verified": true,
+   "frequency": "annual",
+   "period_field": "date",
+   "section": "social",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/hh_poverty_state",
+    "dataset": "hh_poverty_state"
+   },
+   "outputs": [
+    {
+     "id": "dosm.state.poverty",
+     "title": "Absolute poverty rate",
+     "unit": "% of households",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "poverty_absolute"
+    }
+   ],
+   "split_field": "state"
+  },
+  {
+   "id": "dosm.hh_ineq_state",
+   "catalogue_id": "hh_inequality_state",
+   "verified": true,
+   "frequency": "annual",
+   "period_field": "date",
+   "section": "social",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/hh_inequality_state",
+    "dataset": "hh_inequality_state"
+   },
+   "outputs": [
+    {
+     "id": "dosm.state.gini",
+     "title": "Gini coefficient",
+     "unit": "index 0\u20131",
+     "measure": "Household survey",
+     "change_basis": "Level",
+     "value_field": "gini"
+    }
+   ],
+   "split_field": "state"
+  },
+  {
+   "id": "dosm.lfs_state",
+   "catalogue_id": "lfs_qtr_state",
+   "verified": true,
+   "frequency": "quarterly",
+   "period_field": "date",
+   "section": "labour",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/lfs_qtr_state",
+    "dataset": "lfs_qtr_state"
+   },
+   "outputs": [
+    {
+     "id": "dosm.state.u_rate",
+     "title": "Unemployment rate",
+     "unit": "% of labour force",
+     "measure": "Labour Force Survey",
+     "change_basis": "Level",
+     "value_field": "u_rate"
+    },
+    {
+     "id": "dosm.state.p_rate",
+     "title": "Labour force participation rate",
+     "unit": "% of working-age population",
+     "measure": "Labour Force Survey",
+     "change_basis": "Level",
+     "value_field": "p_rate"
+    }
+   ],
+   "split_field": "state"
+  },
+  {
+   "id": "dosm.cpi_state",
+   "catalogue_id": "cpi_state",
+   "verified": true,
+   "frequency": "monthly",
+   "period_field": "date",
+   "section": "monetary",
+   "source": {
+    "name": "Department of Statistics Malaysia (DOSM) via OpenDOSM / data.gov.my",
+    "url": "https://open.dosm.gov.my/data-catalogue/cpi_state",
+    "dataset": "cpi_state"
+   },
+   "outputs": [
+    {
+     "id": "dosm.state.cpi",
+     "title": "Consumer Price Index",
+     "unit": "index",
+     "measure": "CPI (index, DOSM base year)",
+     "change_basis": "Level",
+     "value_field": "index",
+     "where": {
+      "division": "overall"
+     }
+    }
+   ],
+   "split_field": "state"
+  }
+ ],
+ "bnm": [
+  {
+   "id": "bnm.opr",
+   "verified": false,
+   "title": "Overnight Policy Rate (OPR)",
+   "endpoint": "https://api.bnm.gov.my/public/opr",
+   "note": "BNM Open API requires Accept: application/vnd.BNM.API.v1+json. Response shape must be confirmed before enabling.",
+   "source": {
+    "name": "Bank Negara Malaysia (BNM) Open API",
+    "url": "https://apikijangportal.bnm.gov.my/"
+   }
+  }
+ ],
+ "files": [
+  {
+   "_example": true,
+   "id": "example.csv_import",
+   "path": "data/imports/example.csv",
+   "format": "csv",
+   "title": "Example import (disabled)",
+   "unit": "",
+   "section": "macro",
+   "frequency": "annual",
+   "measure": "",
+   "change_basis": "level",
+   "period_column": "period",
+   "value_column": "value",
+   "status": "actual",
+   "source": {
+    "name": "<publisher>",
+    "url": "<direct link to the publication>"
+   },
+   "source_published": "YYYY-MM-DD",
+   "enabled": false
+  }
+ ]
+}
