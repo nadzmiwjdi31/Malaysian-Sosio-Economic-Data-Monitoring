@@ -19,6 +19,7 @@ def main():
     ap.add_argument("--only", default="worldbank,opendosm,bnm,files,manual")
     ap.add_argument("--include-unverified", action="store_true")
     ap.add_argument("--refresh", action="store_true", help="ignore the raw-response cache")
+    ap.add_argument("--cache-only", action="store_true", help="build output from cached API responses without network calls")
     a = ap.parse_args()
     only = set(a.only.split(","))
     cfg = json.load(open(os.path.join(ROOT, "pipeline", "sources.json")))
@@ -28,7 +29,7 @@ def main():
         print(m); lines.append(f"{now_iso()} {m}")
 
     groups = {}
-    if "worldbank" in only: groups["worldbank"] = worldbank.fetch(cfg["worldbank"], log, a.refresh)
+    if "worldbank" in only: groups["worldbank"] = worldbank.fetch(cfg["worldbank"], log, a.refresh, a.cache_only)
     if "opendosm" in only: groups["opendosm"] = opendosm.fetch(cfg["opendosm"], log, a.include_unverified, a.refresh)
     if "bnm" in only:
         for e in cfg["bnm"]:

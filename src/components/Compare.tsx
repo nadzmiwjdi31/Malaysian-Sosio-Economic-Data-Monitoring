@@ -23,13 +23,13 @@ export function ComparePanel({ defaultCode = 'NY.GDP.MKTP.KD.ZG', title = 'Compa
   void bars; void latest
   const yrs = Array.from({ length: 35 }, (_, i) => ({ v: 1990 + i, l: String(1990 + i) }))
   return (
-    <Panel title={title} series={series} timeframe={mode === 'time'}
+    <Panel title={sel.code === defaultCode ? title : 'Cross-country comparison'} series={series} timeframe={mode === 'time'}
       right={<><Select label="Indicator" value={sel.code!} onChange={setCode} options={options.map(o => ({ v: o.code!, l: `${o.title} (${o.unit})` }))} />
         <Select label="Group" value={group} onChange={setGroup} options={Object.keys(GROUPS).map(g => ({ v: g, l: g }))} />
         <Select label="View" value={mode} onChange={setMode} options={[{ v: 'time', l: 'Time series' }, { v: 'year', l: 'Compare years' }]} />
         {mode === 'year' && <><Select value={year} onChange={setYear} options={yrs} /><Select value={year2} onChange={setYear2} options={yrs} /></>}</>}>
       {from => mode === 'time'
-        ? <TimeChart from={from} lines={series.map(s => ({ key: s.country, label: NAMES[s.country] ?? s.country, series: s, color: s.country === 'MYS' ? '#0f1b2d' : undefined }))} />
+        ? <TimeChart from={from} unit={sel.unit} lines={series.map(s => ({ key: s.country, label: NAMES[s.country] ?? s.country, series: s, color: s.country === 'MYS' ? '#0f1b2d' : undefined }))} />
         : <div className="overflow-auto"><table className="num w-full text-[12px]"><thead><tr className="border-b border-line text-left text-muted"><th className="py-1">Country</th><th>{year}</th><th>{year2}</th><th>Change</th></tr></thead><tbody>
           {GROUPS[group].map(c => { const s = all.find(x => x.id === `WB.${sel.code}.${c}`); const a = s?.obs.find(o => +o.p === year)?.v, b = s?.obs.find(o => +o.p === year2)?.v
             return <tr key={c} className={`border-b border-line ${c === 'MYS' ? 'font-semibold' : ''}`}><td className="py-1">{NAMES[c]}</td><td>{a?.toFixed(2) ?? 'n/a'}</td><td>{b?.toFixed(2) ?? 'n/a'}</td><td>{a !== undefined && b !== undefined ? (b - a).toFixed(2) : '—'}</td></tr> })}</tbody></table>

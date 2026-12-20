@@ -25,7 +25,7 @@ export function TimeChart({ lines, kind = 'line', stacked, from = 0, height = 24
       const c = l.color ?? PALETTE[i % PALETTE.length]
       if (kind === 'bar') return <Bar key={l.key} dataKey={l.key} name={l.label} fill={c} stackId={stacked ? 's' : undefined} isAnimationActive={false} />
       if (kind === 'area') return <Area key={l.key} dataKey={l.key} name={l.label} stroke={c} fill={c} fillOpacity={0.55} stackId={stacked ? 's' : undefined} connectNulls isAnimationActive={false} />
-      return <Line key={l.key} dataKey={l.key} name={l.label} stroke={c} strokeWidth={1.8} dot={rows.length < 30} connectNulls isAnimationActive={false} />
+      return <Line key={l.key} dataKey={l.key} name={l.label} stroke={c} strokeWidth={1.8} dot={false} connectNulls isAnimationActive={false} />
     })}
   </>
   return <ResponsiveContainer width="100%" height={height}>

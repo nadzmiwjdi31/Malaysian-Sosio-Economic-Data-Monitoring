@@ -10,10 +10,12 @@ from common import http_json, make_series
 CACHE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "cache", "worldbank")
 
 
-def _get(url, key, refresh):
+def _get(url, key, refresh, cache_only=False):
     path = os.path.join(CACHE, key + ".json")
     if not refresh and os.path.exists(path):
         return json.load(open(path))
+    if cache_only:
+        raise RuntimeError('not cached (cache-only run)')
     data = http_json(url, retries=4, timeout=90)
     if isinstance(data, list) and len(data) > 1 and data[1]:
         os.makedirs(CACHE, exist_ok=True)
@@ -21,7 +23,7 @@ def _get(url, key, refresh):
     return data
 
 
-def fetch(cfg, log, refresh=False):
+def fetch(cfg, log, refresh=False, cache_only=False):
     countries = [cfg["country"]] + cfg["compare_countries"]
     base = cfg["source"]["api"]
 
@@ -30,7 +32,7 @@ def fetch(cfg, log, refresh=False):
         iso = countries if ind.get("compare") else [cfg["country"]]
         url = f"{base}country/{';'.join(iso)}/indicator/{code}?format=json&per_page=2000&date=1990:2030"
         try:
-            return ind, _get(url, code, refresh), None
+            return ind, _get(url, code, refresh, cache_only), None
         except Exception as e:  # noqa: BLE001
             return ind, None, str(e)
 
