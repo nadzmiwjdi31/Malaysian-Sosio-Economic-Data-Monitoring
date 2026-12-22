@@ -2,14 +2,14 @@
  "files": {
   "opendosm": {
    "path": "opendosm.json",
-   "generatedAt": "2026-12-21T10:44:42Z",
+   "generatedAt": "2026-12-22T10:19:36Z",
    "series": 179
   },
   "worldbank": {
    "path": "worldbank.json",
-   "generatedAt": "2026-12-21T10:44:42Z",
+   "generatedAt": "2026-12-22T10:19:36Z",
    "series": 150
   }
  },
- "generatedAt": "2026-12-21T10:44:42Z"
+ "generatedAt": "2026-12-22T10:19:36Z"
 }
