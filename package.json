@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "serve": "node server/index.mjs",
     "ingest": "python3 pipeline/ingest.py",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsc --noEmit && node --test tests/*.test.mjs && python3 -m unittest discover -s tests"
   },
   "dependencies": {
     "react": "^19.3.1",

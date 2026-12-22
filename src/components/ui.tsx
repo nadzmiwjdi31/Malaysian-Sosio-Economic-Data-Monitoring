@@ -64,7 +64,7 @@ export function Panel({ title, subtitle, series, children, timeframe, className 
           <h3 className="text-[13px] font-semibold text-navy">{title}</h3>
           {subtitle && <p className="text-[11.5px] text-muted">{subtitle}</p>}
         </div>
-        <div className="flex items-center gap-1 text-[11px]">
+        <div className="flex min-w-0 max-w-full flex-wrap items-center gap-1 text-[11px]">
           {right}
           {timeframe && RANGES.map(([l, y]) => (
             <button key={l} onClick={() => setR(y)} className={`border px-1.5 py-px ${r === y ? 'border-accent bg-accent text-white' : 'border-line text-muted hover:border-accent'}`}>{l}</button>
@@ -94,7 +94,7 @@ export function Page({ title, kicker, children }: { title: string; kicker?: stri
   )
 }
 export const Grid = ({ cols = 2, children }: { cols?: 1 | 2 | 3 | 4; children: ReactNode }) => (
-  <div className={`grid gap-3 ${cols === 1 ? '' : cols === 2 ? 'lg:grid-cols-2' : cols === 3 ? 'lg:grid-cols-3' : 'md:grid-cols-2 xl:grid-cols-4'}`}>{children}</div>
+  <div className={`grid grid-cols-1 gap-3 *:min-w-0 ${cols === 1 ? '' : cols === 2 ? 'lg:grid-cols-2' : cols === 3 ? 'lg:grid-cols-3' : 'md:grid-cols-2 xl:grid-cols-4'}`}>{children}</div>
 )
 export function Callout({ title, children, tone = 'info' }: { title: string; children: ReactNode; tone?: 'info' | 'warn' }) {
   return (
@@ -105,8 +105,8 @@ export function Callout({ title, children, tone = 'info' }: { title: string; chi
 }
 export function Select<T extends string | number>({ value, onChange, options, label }: { value: T; onChange: (v: T) => void; options: { v: T; l: string }[]; label?: string }) {
   return (
-    <label className="inline-flex items-center gap-1 text-[11.5px] text-muted">{label}
-      <select className="border border-line bg-white px-1 py-0.5 text-ink" value={value} onChange={e => onChange((typeof value === 'number' ? Number(e.target.value) : e.target.value) as T)}>
+    <label className="inline-flex max-w-full items-center gap-1 text-[11.5px] text-muted">{label}
+      <select className="min-w-0 border border-line bg-white px-1 py-0.5 text-ink" value={value} onChange={e => onChange((typeof value === 'number' ? Number(e.target.value) : e.target.value) as T)}>
         {options.map(o => <option key={String(o.v)} value={o.v}>{o.l}</option>)}
       </select>
     </label>
