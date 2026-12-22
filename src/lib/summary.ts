@@ -3,6 +3,8 @@ import { annualAvg, latest, previous, yoyOf } from './stats'
 
 type Pick = (...ids: string[]) => Series | undefined
 const f1 = (n: number) => n.toFixed(1)
+/** "grew 4.9%" or "contracted 1.2%": the verb must follow the sign. */
+const grew = (n: number) => (n < 0 ? `contracted ${f1(-n)}%` : `grew ${f1(n)}%`)
 const rm = (v: number) => `RM${(v / 1e9).toFixed(1)}bn`
 
 /** Rule-based summary. Every clause is produced from an ingested observation and cites its period. Returns [] when no data exist. */
@@ -12,8 +14,8 @@ export function buildSummary(pick: Pick): { text: string; refs: Series[] }[] {
 
   const gy = pick('dosm.gdp_real.yoy'), gq = pick('dosm.gdp_real.qoq_sa'), ga = pick('WB.NY.GDP.MKTP.KD.ZG.MYS')
   const a = latest(gy), b = previous(gy), q = latest(gq)
-  if (a) add(`Real GDP grew ${f1(a.v)}% year-on-year in ${a.p}${q ? ` (${f1(q.v)}% quarter-on-quarter, seasonally adjusted, in ${q.p})` : ''}${b ? `, versus ${f1(b.v)}% in ${b.p}` : ''}.`, gy, gq)
-  else if (latest(ga)) add(`Real GDP grew ${f1(latest(ga)!.v)}% in ${latest(ga)!.p} (annual, constant prices).`, ga)
+  if (a) add(`Real GDP ${grew(a.v)} year-on-year in ${a.p}${q ? ` (${f1(q.v)}% quarter-on-quarter, seasonally adjusted, in ${q.p})` : ''}${b ? `, versus ${f1(b.v)}% in ${b.p}` : ''}.`, gy, gq)
+  else if (latest(ga)) add(`Real GDP ${grew(latest(ga)!.v)} in ${latest(ga)!.p} (annual, constant prices).`, ga)
 
   const cy = pick('dosm.cpi.yoy', 'WB.FP.CPI.TOTL.ZG.MYS'), u = pick('dosm.lfs.u_rate', 'WB.SL.UEM.TOTL.ZS.MYS')
   const c = latest(cy), cu = latest(u)
@@ -28,7 +30,7 @@ export function buildSummary(pick: Pick): { text: string; refs: Series[] }[] {
   if (w && wp && +w.p - +wp.p === 1) {
     const ci = cpiA?.obs.find(o => o.p === w.p), cp = cpiA?.obs.find(o => o.p === wp.p)
     const wg = ((w.v - wp.v) / wp.v) * 100
-    add(`Median monthly wages rose ${f1(wg)}% to RM${w.v.toLocaleString('en-GB')} in ${w.p}${ci && cp ? `, versus average CPI inflation of ${f1(((ci.v - cp.v) / cp.v) * 100)}% over the same calendar year (derived)` : ''}.`, wm, pick('dosm.cpi.index'))
+    add(`Median monthly wages ${wg < 0 ? 'fell' : 'rose'} ${f1(Math.abs(wg))}% to RM${w.v.toLocaleString('en-GB')} in ${w.p}${ci && cp ? `, versus average CPI inflation of ${f1(((ci.v - cp.v) / cp.v) * 100)}% over the same calendar year (derived)` : ''}.`, wm, pick('dosm.cpi.index'))
   }
 
   const ca = pick('WB.BN.CAB.XOKA.GD.ZS.MYS'), fb = pick('WB.GC.NLD.TOTL.GD.ZS.MYS'), debt = pick('WB.GC.DOD.TOTL.GD.ZS.MYS'), fdi = pick('WB.BX.KLT.DINV.WD.GD.ZS.MYS'), fx = pick('WB.PA.NUS.FCRF.MYS')
@@ -37,6 +39,6 @@ export function buildSummary(pick: Pick): { text: string; refs: Series[] }[] {
   if (bl || dl) add(`${bl ? `Central-government net ${bl.v < 0 ? 'borrowing' : 'lending'} was ${f1(Math.abs(bl.v))}% of GDP in ${bl.p}` : ''}${bl && dl ? '; ' : ''}${dl ? `${bl ? 'central-government' : 'Central-government'} debt was ${f1(dl.v)}% of GDP in ${dl.p}` : ''} (World Bank, central government basis).`, fb, debt)
   if (latest(fdi)) add(`Net FDI inflows were ${f1(latest(fdi)!.v)}% of GDP in ${latest(fdi)!.p} (realised balance-of-payments flows, not approved commitments).`, fdi)
   const x = latest(fx), xp = previous(fx)
-  if (x && xp) add(`The ringgit averaged ${x.v.toFixed(3)} per US dollar in ${x.p} versus ${xp.v.toFixed(3)} in ${xp.p}, i.e. ${x.v > xp.v ? 'weaker' : 'stronger'} on an annual-average basis.`, fx)
+  if (x && xp) add(`The ringgit averaged ${x.v.toFixed(3)} per US dollar in ${x.p} versus ${xp.v.toFixed(3)} in ${xp.p}, i.e. ${x.v > xp.v ? 'weaker' : x.v < xp.v ? 'stronger' : 'unchanged'} on an annual-average basis.`, fx)
   return out
 }
