@@ -32,6 +32,7 @@ Settings → Pages → Source: **GitHub Actions**. Serving the branch directly s
 |---|---|---|
 | Source registry | `pipeline/sources.json` | Declarative: World Bank indicators, OpenDOSM/data.gov.my datasets, BNM endpoints, CSV/Excel imports |
 | Connectors | `pipeline/connectors/` | `worldbank`, `opendosm`, `files` (CSV/xlsx, optional `group_column`), `manual` |
+| News | `pipeline/connectors/feeds.py` | Headline, date and link only. MOF by RSS (English, Malay); DOSM from its official release list, as it has no RSS. Headlines are kept apart from the statistics |
 | Validation | `pipeline/common.py` | period format, numeric values, duplicates, source name + URL, status ∈ actual/estimate/projected. Missing values stay missing |
 | Storage | `public/data/*.json`, `sql/schema.sql` | JSON for the static site; Postgres/Supabase schema (with revision vintages) for a DB deployment |
 | Publishing | `.github/workflows/site.yml` | Tests, builds and publishes on every push to `main`; every night it ingests first. Failures in one source never overwrite another's data |
@@ -51,6 +52,8 @@ CSV/PNG export per panel, whole-catalogue CSV, summary and reference export.
 
 ## Current status
 See **Data Sources & Methodology** in the app for what is connected vs awaiting. World Bank (annual) and DOSM via OpenDOSM /
-data.gov.my (monthly, quarterly and annual) are connected. BNM, MOF, MIDA, MATRADE, UNDP, IMF, news feeds and state-level maps
-are **awaiting integration**.
+data.gov.my (monthly, quarterly and annual) are connected, as are official headlines from MOF and DOSM. BNM and MITI refuse automated requests
+(bot check; closed connections), so their news is **awaiting integration**, as are BNM, MOF, MIDA, MATRADE, UNDP and IMF figures and state-level maps.
+
+To add a feed, put an entry in `pipeline/sources.json` → `feeds` and run `python3 pipeline/ingest.py --only feeds`.
 The analyst assistant is retrieval-grounded (facts / interpretations / limitations labelled); LLM synthesis is optional and untested without a server key.

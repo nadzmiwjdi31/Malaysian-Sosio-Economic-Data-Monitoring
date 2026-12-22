@@ -1299,5 +1299,60 @@
    "source_published": "YYYY-MM-DD",
    "enabled": false
   }
+ ],
+ "feeds": [
+  {
+   "id": "mof_en",
+   "publisher": "MOF",
+   "name": "Ministry of Finance: press releases",
+   "language": "en",
+   "kind": "rss",
+   "enabled": true,
+   "host": "mof.gov.my",
+   "homepage": "https://www.mof.gov.my/portal/en/news/press-release",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release?format=feed&type=rss"
+  },
+  {
+   "id": "mof_ms",
+   "publisher": "MOF",
+   "name": "Kementerian Kewangan: siaran media",
+   "language": "ms",
+   "kind": "rss",
+   "enabled": true,
+   "host": "mof.gov.my",
+   "homepage": "https://www.mof.gov.my/portal/ms/berita/siaran-media",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media?format=feed&type=rss"
+  },
+  {
+   "id": "dosm",
+   "publisher": "DOSM",
+   "name": "Department of Statistics Malaysia: latest releases",
+   "language": "en",
+   "kind": "dosm_releases",
+   "enabled": true,
+   "host": "dosm.gov.my",
+   "homepage": "https://www.dosm.gov.my/portal-main/home",
+   "url": "https://www.dosm.gov.my/portal-main/home"
+  },
+  {
+   "id": "bnm",
+   "publisher": "BNM",
+   "name": "Bank Negara Malaysia",
+   "language": "en",
+   "kind": "rss",
+   "enabled": false,
+   "homepage": "https://www.bnm.gov.my/",
+   "reason": "The BNM website answers automated requests with a bot check, so no feed address could be confirmed."
+  },
+  {
+   "id": "miti",
+   "publisher": "MITI",
+   "name": "Ministry of Investment, Trade and Industry",
+   "language": "en",
+   "kind": "rss",
+   "enabled": false,
+   "homepage": "https://www.miti.gov.my/",
+   "reason": "The MITI website closed every connection from the ingest server, so no feed address could be confirmed."
+  }
  ]
 }

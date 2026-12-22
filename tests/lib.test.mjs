@@ -27,3 +27,8 @@ test('year-on-year skips periods with no base', () => {
   assert.deepEqual(S.yoyOf(series('x', { '2025-01': 100, '2026-01': 110, '2026-02': 120 })).obs.map(o => [o.p, Math.round(o.v)]), [['2026-01', 10]])
 })
 test('annual average needs all 12 months', () => assert.equal(S.annualAvg(series('x', { '2026-01': 1, '2026-02': 2 })), undefined))
+test('axis ticks are round and cover the data', () => {
+  assert.deepEqual(S.niceTicks(-16.9, 18.2), [-20, -10, 0, 10, 20])
+  assert.deepEqual(S.niceTicks(2.8, 5.3), [2, 3, 4, 5, 6])
+  for (const [a, b] of [[67.4, 71], [0, 2.01e12], [5, 5], [-6.7, -2.9]]) { const t = S.niceTicks(a, b); assert.ok(t[0] <= a && t.at(-1) >= b && t.length < 9, String(t)) }
+})

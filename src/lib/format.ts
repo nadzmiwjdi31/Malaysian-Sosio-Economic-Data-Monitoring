@@ -22,3 +22,11 @@ export function fmtDate(iso?: string | null) {
   if (!iso) return 'not recorded'
   const d = new Date(iso); return isNaN(+d) ? iso : d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
 }
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+/** 2026-11 → Nov 2026, 2026-Q3 → Q3 2026, 2026-12-18 → 18 Dec 2026 */
+export function fmtPeriod(p: string) {
+  const [y, m, d] = String(p).split('-')
+  if (!m) return y
+  if (m.startsWith('Q')) return `${m} ${y}`
+  return `${d ? +d + ' ' : ''}${MON[+m - 1] ?? m} ${y}`
+}

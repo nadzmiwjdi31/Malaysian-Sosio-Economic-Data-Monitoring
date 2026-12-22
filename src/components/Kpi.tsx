@@ -1,43 +1,35 @@
 import type { KpiDef } from '../lib/kpis'
 import { useData } from '../lib/data'
 import { useWatch } from '../lib/watch'
-import { change, latest, previous } from '../lib/stats'
-import { fmtDate, show } from '../lib/format'
-import { Awaiting, Badge } from './ui'
+import { at, change, latest, previous } from '../lib/stats'
+import { fmtDate, fmtPeriod, show } from '../lib/format'
+import { Badge, kindOf } from './ui'
 import { Spark } from './charts'
+import { Icon } from './icons'
 
 export function Kpi({ def }: { def: KpiDef }) {
   const { get } = useData(); const w = useWatch()
   const s = def.ids.map(get).find(Boolean), alt = def.alt ? get(def.alt.id) : undefined
   const cur = latest(s), prev = previous(s), ch = change(s)
-  const five = s && cur ? s.obs.find(o => +o.p === +cur.p - 5) : undefined
-  const good = ch ? (def.good === 'neutral' ? 'text-muted' : (ch.value > 0) === (def.good === 'up') ? 'text-pos' : ch.value === 0 ? 'text-muted' : 'text-neg') : 'text-muted'
-  const star = w.list.includes(s?.id ?? def.ids[0])
+  const five = s && cur ? at(s, `${+cur.p.slice(0, 4) - 5}${cur.p.slice(4)}`) : undefined
+  const tone = !ch || def.good === 'neutral' || ch.value === 0 ? 'text-ink' : (ch.value > 0) === (def.good === 'up') ? 'text-pos' : 'text-neg'
+  const id = s?.id ?? def.ids[0], star = w.list.includes(id)
   return (
-    <div className="border border-line bg-card p-3">
-      <div className="flex items-start justify-between">
-        <div className="text-[11.5px] font-semibold uppercase tracking-wide text-muted">{def.label}</div>
-        <button title={star ? 'Remove from watchlist' : 'Add to watchlist'} onClick={() => w.toggle(s?.id ?? def.ids[0])} className={star ? 'text-warn' : 'text-stone-300 hover:text-warn'}>★</button>
+    <div className="flex flex-col px-3 pb-2.5 pt-2">
+      <div className="flex items-start justify-between gap-1">
+        <h3 className="pt-1 text-[12.5px] font-medium leading-tight text-ink">{def.label}</h3>
+        <button aria-pressed={star} aria-label={`${star ? 'Remove' : 'Add'} ${def.label} ${star ? 'from' : 'to'} watchlist`} title={star ? 'Remove from watchlist' : 'Add to watchlist'} onClick={() => w.toggle(id)} className={`icon-btn -mr-1.5 ${star ? '!text-warn' : '!text-[#9aa5b3] hover:!text-warn'}`}><Icon name="star" size={14} fill={star} /></button>
       </div>
-      {!s || !cur ? (
-        <div className="mt-2">{def.awaiting ? <Awaiting compact what="Series not yet ingested" source={def.awaiting.source} how={def.awaiting.how} /> : <Awaiting compact what="Series not yet ingested" source={def.ids[0].startsWith('WB.') ? 'World Bank WDI (annual)' : 'see Data Sources'} how="Run `npm run ingest`." />}</div>
-      ) : (<>
-        <div className="mt-1 flex items-baseline gap-2">
-          <span className="num text-[26px] font-semibold leading-none text-navy">{show(s, cur.v)}</span>
-          {alt && latest(alt) && <span className="num text-[13px] text-muted">{show(alt, latest(alt)!.v)}</span>}
+      {!s || !cur ? <div className="mt-1 text-[11.5px] leading-snug text-muted"><Badge kind="awaiting">Awaiting integration</Badge><div className="mt-1.5">{def.awaiting ? `${def.awaiting.source}. ${def.awaiting.how}` : 'See Data Sources & Methodology.'}</div></div> : <>
+        <div className="flex flex-wrap items-baseline gap-x-2"><span className="num text-[23px] font-semibold leading-8 tracking-[-0.01em] text-navy">{show(s, cur.v)}</span>{alt && latest(alt) && <span className="num text-[12px] text-muted">{show(alt, latest(alt)!.v)}</span>}</div>
+        {ch && prev && <div className="num text-[12px] leading-snug text-muted"><span className={`inline-flex items-center gap-0.5 font-semibold ${tone}`}><Icon name={ch.value > 0 ? 'up' : ch.value < 0 ? 'down' : 'flat'} size={11} />{Math.abs(ch.value).toFixed(ch.kind === 'pp' ? 2 : 1)}{ch.kind === 'pp' ? (s.unit.startsWith('%') ? ' pp' : '') : '%'}</span> from {show(s, prev.v)} in {fmtPeriod(prev.p)}</div>}
+        <div className="my-1"><Spark s={s} /></div>
+        <div className="mt-auto text-[11px] leading-[1.45] text-muted">
+          <div>{fmtPeriod(cur.p)}. {def.note ?? (s.changeBasis === 'Level' ? s.measure : s.changeBasis)}</div>
+          {five && <div className="num">5 years earlier: {show(s, five.v)}</div>}
+          <div><a className="link" href={s.source.url} target="_blank" rel="noreferrer" title={s.source.name}>{s.source.name.startsWith('Dep') ? 'DOSM' : 'World Bank'}</a>, {s.sourceUpdated ? `updated ${fmtDate(s.sourceUpdated)}` : `retrieved ${fmtDate(s.retrievedAt)}`}{kindOf(s) !== 'actual' && <> <Badge kind={kindOf(s)} /></>}</div>
         </div>
-        <div className="mt-1 flex items-center gap-2 text-[12px]">
-          {ch && <span className={`num font-semibold ${good}`}>{ch.value > 0 ? '▲' : ch.value < 0 ? '▼' : '■'} {Math.abs(ch.value).toFixed(2)}{ch.kind === 'pp' ? ' pp' : '%'}</span>}
-          {prev && <span className="text-muted">prev {show(s, prev.v)} ({prev.p})</span>}
-        </div>
-        <Spark s={s} color="#3b6ea5" />
-        <div className="text-[11px] leading-snug text-muted">
-          {five && <div>5 yrs earlier ({five.p}): <span className="num">{show(s, five.v)}</span></div>}
-          <div>{def.note ?? `${s.measure}; ${s.changeBasis}`}</div>
-          <div>Period {cur.p} · <Badge kind={cur.s ?? s.status} /> · updated {fmtDate(s.sourceUpdated)}</div>
-          <a className="text-accent underline" href={s.source.url} target="_blank" rel="noreferrer">{s.source.name}</a>
-        </div>
-      </>)}
+      </>}
     </div>
   )
 }

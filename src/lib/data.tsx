@@ -1,10 +1,13 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import type { Manifest, Series } from './types'
+import type { Feeds, Manifest, Series } from './types'
 
 interface Store {
   loading: boolean
   manifest: Manifest | null
   all: Series[]
+  feeds: Feeds | null
+  /** the data files could not be loaded at all */
+  failed: boolean
   get: (id: string) => Series | undefined
   wb: (code: string, iso?: string) => Series | undefined
   /** first existing series among the given ids */
@@ -17,16 +20,17 @@ const Ctx = createContext<Store>(null as never)
 export const useData = () => useContext(Ctx)
 
 export function DataProvider({ children }: { children: ReactNode }) {
-  const [state, setState] = useState<{ loading: boolean; manifest: Manifest | null; all: Series[] }>({ loading: true, manifest: null, all: [] })
+  const [state, setState] = useState<{ loading: boolean; manifest: Manifest | null; all: Series[]; feeds: Feeds | null; failed: boolean }>({ loading: true, manifest: null, all: [], feeds: null, failed: false })
   useEffect(() => {
     (async () => {
       try {
         const m: Manifest = await (await fetch(`${import.meta.env.BASE_URL}data/manifest.json`)).json()
+        const feeds: Promise<Feeds | null> = m.feeds ? fetch(`${import.meta.env.BASE_URL}data/${m.feeds.path}`).then(r => r.json()).catch(() => null) : Promise.resolve(null)
         const docs = await Promise.all(Object.values(m.files ?? {}).map(async f => {
           try { return (await (await fetch(`${import.meta.env.BASE_URL}data/${f.path}`)).json()).series as Series[] } catch { return [] }
         }))
-        setState({ loading: false, manifest: m, all: docs.flat() })
-      } catch { setState({ loading: false, manifest: null, all: [] }) }
+        setState({ loading: false, manifest: m, all: docs.flat(), feeds: await feeds, failed: false })
+      } catch { setState({ loading: false, manifest: null, all: [], feeds: null, failed: true }) }
     })()
   }, [])
   const value = useMemo<Store>(() => {

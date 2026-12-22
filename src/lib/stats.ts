@@ -53,6 +53,14 @@ export function merge(map: Record<string, Series | undefined>, from = 0): Record
   return [...rows.values()].sort((a, b) => String(a.p).localeCompare(String(b.p)))
 }
 
+/** Round axis ticks covering [lo, hi], with the decimals (or scaled decimals) the step needs. */
+export function niceTicks(lo: number, hi: number, n = 4): number[] {
+  if (lo === hi) { const d = Math.abs(lo) * 0.1 || 1; lo -= d; hi += d }
+  const raw = (hi - lo) / n, mag = 10 ** Math.floor(Math.log10(raw)), step = [1, 2, 2.5, 5, 10].find(k => k * mag >= raw * 0.95)! * mag
+  const a = Math.floor(lo / step + 1e-9), b = Math.ceil(hi / step - 1e-9)
+  return Array.from({ length: b - a + 1 }, (_, i) => +((a + i) * step).toPrecision(12))
+}
+
 const prevYear = (p: string) => `${+p.slice(0, 4) - 1}${p.slice(4)}`
 /** Year-on-year % change for annual/quarterly/monthly series (same period one year earlier). */
 export function yoyOf(s?: Series): Series | undefined {
