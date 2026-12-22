@@ -8,4 +8,6 @@ export interface Series {
   source: SourceRef; retrievedAt: string; sourceUpdated: string | null
   notes: string | null; obs: Obs[]; compare?: boolean; code?: string; dataset?: string; split?: string; splitLabel?: string; splitField?: string
 }
-export interface Manifest { generatedAt?: string; files: Record<string, { path: string; generatedAt: string; series: number }> }
+export interface Manifest { generatedAt?: string; files: Record<string, { path: string; generatedAt: string; series: number }>; feeds?: { path: string; generatedAt: string; items: number } }
+export interface Feed { id: string; publisher: string; name: string; language: string; kind: string; homepage: string; url?: string; status: 'connected' | 'stale' | 'awaiting'; reason?: string; fetchedAt?: string }
+export interface Feeds { generatedAt: string; feeds: Feed[]; items: { feed: string; title: string; url: string; date: string }[] }

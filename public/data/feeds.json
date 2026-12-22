@@ -1,0 +1,372 @@
+{
+ "generatedAt": "2026-12-22T12:26:30Z",
+ "feeds": [
+  {
+   "id": "mof_en",
+   "publisher": "MOF",
+   "name": "Ministry of Finance: press releases",
+   "language": "en",
+   "kind": "rss",
+   "homepage": "https://www.mof.gov.my/portal/en/news/press-release",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release?format=feed&type=rss",
+   "status": "connected",
+   "fetchedAt": "2026-12-22T12:26:25Z"
+  },
+  {
+   "id": "mof_ms",
+   "publisher": "MOF",
+   "name": "Kementerian Kewangan: siaran media",
+   "language": "ms",
+   "kind": "rss",
+   "homepage": "https://www.mof.gov.my/portal/ms/berita/siaran-media",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media?format=feed&type=rss",
+   "status": "connected",
+   "fetchedAt": "2026-12-22T12:26:26Z"
+  },
+  {
+   "id": "dosm",
+   "publisher": "DOSM",
+   "name": "Department of Statistics Malaysia: latest releases",
+   "language": "en",
+   "kind": "dosm_releases",
+   "homepage": "https://www.dosm.gov.my/portal-main/home",
+   "url": "https://www.dosm.gov.my/portal-main/home",
+   "status": "connected",
+   "fetchedAt": "2026-12-22T12:26:30Z"
+  },
+  {
+   "id": "bnm",
+   "publisher": "BNM",
+   "name": "Bank Negara Malaysia",
+   "language": "en",
+   "kind": "rss",
+   "homepage": "https://www.bnm.gov.my/",
+   "status": "awaiting",
+   "reason": "The BNM website answers automated requests with a bot check, so no feed address could be confirmed."
+  },
+  {
+   "id": "miti",
+   "publisher": "MITI",
+   "name": "Ministry of Investment, Trade and Industry",
+   "language": "en",
+   "kind": "rss",
+   "homepage": "https://www.miti.gov.my/",
+   "status": "awaiting",
+   "reason": "The MITI website closed every connection from the ingest server, so no feed address could be confirmed."
+  }
+ ],
+ "items": [
+  {
+   "title": "Penghargaan Atas Amanah Sebagai Menteri Kewangan",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/penghargaan-atas-amanah-sebagai-menteri-kewangan",
+   "date": "2026-12-22",
+   "feed": "mof_ms"
+  },
+  {
+   "title": "Monthly External Trade Statistics, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026",
+   "date": "2026-12-18",
+   "feed": "dosm"
+  },
+  {
+   "title": "Consumer Price Index, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/consumer-price-index-nov2026",
+   "date": "2026-12-18",
+   "feed": "dosm"
+  },
+  {
+   "title": "Malaysian Well-being Index, 2025",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-well-being-index-2025",
+   "date": "2026-12-18",
+   "feed": "dosm"
+  },
+  {
+   "title": "Graduates Statistics 2025",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/graduates-statistics-2025",
+   "date": "2026-12-18",
+   "feed": "dosm"
+  },
+  {
+   "title": "Statistics Yearbook, Sarawak",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/statistics-yearbook-sarawak2025",
+   "date": "2026-12-17",
+   "feed": "dosm"
+  },
+  {
+   "title": "Statistics Yearbook, Sabah",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/statistics-yearbook-sabah2025",
+   "date": "2026-12-17",
+   "feed": "dosm"
+  },
+  {
+   "title": "Sustainable Development Goals Indicators Report, Malaysia 2025 (Executive Summary)",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/sustainable-development-goals-indicators-report-malaysia--executive-summary",
+   "date": "2026-12-17",
+   "feed": "dosm"
+  },
+  {
+   "title": "RON97 Dan RON95 Tanpa Subsidi Turun 5 Sen, Diesel Tanpa Subsidi Turun 15 Sen Seliter",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/ron97-dan-ron95-tanpa-subsidi-turun-5-sen-diesel-tanpa-subsidi-turun-15-sen-seliter",
+   "date": "2026-12-16",
+   "feed": "mof_ms"
+  },
+  {
+   "title": "Penghargaan Kepada Datuk Seri Amir Hamzah Azizan Atas Sumbangan Kepada Reformasi Fiskal Dan Kesejahteraan Rakyat",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/penghargaan-kepada-datuk-seri-amir-hamzah-azizan-atas-sumbangan-kepada-reformasi-fiskal-dan-kesejahteraan-rakyat",
+   "date": "2026-12-11",
+   "feed": "mof_ms"
+  },
+  {
+   "title": "Performance of Wholesale & Retail Trade, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/performance-of-wholesale--retail-trade-oct2026",
+   "date": "2026-12-11",
+   "feed": "dosm"
+  },
+  {
+   "title": "Monthly Manufacturing Statistics, Malaysia, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-manufacturing-statistics-malaysia-oct2026",
+   "date": "2026-12-11",
+   "feed": "dosm"
+  },
+  {
+   "title": "Index of Industrial Production, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/index-of-industrial-production-oct2026",
+   "date": "2026-12-11",
+   "feed": "dosm"
+  },
+  {
+   "title": "Labour Force Statistics, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/labour-force-statistics-oct2026",
+   "date": "2026-12-11",
+   "feed": "dosm"
+  },
+  {
+   "title": "Monthly Rubber Statistics, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-oct2026",
+   "date": "2026-12-10",
+   "feed": "dosm"
+  },
+  {
+   "title": "Special Release 3 - Mechanical and Electrical Works Malaysia, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/special-release----mechanical-and-electrical-works-malaysia-nov2026",
+   "date": "2026-12-10",
+   "feed": "dosm"
+  },
+  {
+   "title": "Special Release 2 - For Building and Structural Works Sabah and Sarawak, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/special-release----for-building-and-structural-works-sabah-and-sarawak-nov2026",
+   "date": "2026-12-10",
+   "feed": "dosm"
+  },
+  {
+   "title": "Special Release 2 - For Building and Structural Works, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/special-release----for-building-and-structural-works-nov2026",
+   "date": "2026-12-10",
+   "feed": "dosm"
+  },
+  {
+   "title": "Special Release 1 - For Civil Engineering Works Sabah and Sarawak, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/special-release----for-civil-engineering-works-sabah-and-sarawak-nov2026",
+   "date": "2026-12-10",
+   "feed": "dosm"
+  },
+  {
+   "title": "Special Release 1 - For Civil Engineering Works Peninsular Malaysia, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/special-release----for-civil-engineering-works-peninsular-malaysia-nov2026",
+   "date": "2026-12-10",
+   "feed": "dosm"
+  },
+  {
+   "title": "Ron97 Naik 10 Sen, Ron95 Tanpa Subsidi Kekal, Diesel Tanpa Subsidi Turun 5 Sen Seliter",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/ron97-naik-10-sen-ron95-tanpa-subsidi-kekal-diesel-tanpa-subsidi-turun-5-sen-seliter",
+   "date": "2026-12-09",
+   "feed": "mof_ms"
+  },
+  {
+   "title": "National Economic Accounts of Malaysia 2024",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/national-economic-accounts-of-malaysia-2024",
+   "date": "2026-12-09",
+   "feed": "dosm"
+  },
+  {
+   "title": "Malaysia’s Domestic Tourism Survey, Third Quarter 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/malaysias-domestic-tourism-survey-Q32026",
+   "date": "2026-12-03",
+   "feed": "dosm"
+  },
+  {
+   "title": "Mining of Petroleum and Natural Gas Statistics, Third Quarter 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/mining-of-petroleum-and-natural-gas-statistics-q32026",
+   "date": "2026-12-03",
+   "feed": "dosm"
+  },
+  {
+   "title": "Harga RON97 Turun 10 Sen Seliter, RON95 dan Diesel Tanpa Subsidi Turun 5 Sen Seliter",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/harga-ron97-turun-10-sen-seliter-ron95-dan-diesel-tanpa-subsidi-turun-5-sen-seliter",
+   "date": "2026-12-02",
+   "feed": "mof_ms"
+  },
+  {
+   "title": "Tinjauan Penarafan Kredit Malaysia Disemak Naik oleh Fitch Kepada Positif Buat Kali Pertama Dalam 18 Tahun, Seiring Kemajuan Ekonomi dan Fiskal",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/fitch-semak-naik-tinjauan-penarafan-kredit-malaysia-02122026",
+   "date": "2026-12-02",
+   "feed": "mof_ms"
+  },
+  {
+   "title": "Physical Supply and Use Table: Water Account 2016-2021",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/physical-supply-and-use-table-water-account-2021",
+   "date": "2026-11-30",
+   "feed": "dosm"
+  },
+  {
+   "title": "Subnational Statistics Parliament and State Legislative Assembly",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/subnational-statistics-parliament-and-state-legislative-assembly-2025",
+   "date": "2026-11-30",
+   "feed": "dosm"
+  },
+  {
+   "title": "Business Tendency Statistics, Fourth Quarter 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/business-tendency-statistics-q42026",
+   "date": "2026-11-30",
+   "feed": "dosm"
+  },
+  {
+   "title": "My Local Stats (Malaysia, State & Administrative District) 2025",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/my-local-stats-malaysia-state--administrative-district-2025",
+   "date": "2026-11-30",
+   "feed": "dosm"
+  },
+  {
+   "title": "Malaysia External Trade Indices, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/malaysia-external-trade-indices-oct2026",
+   "date": "2026-11-27",
+   "feed": "dosm"
+  },
+  {
+   "title": "Export Import Statistics by State, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/export-import-statistics-by-state-oct2026",
+   "date": "2026-11-27",
+   "feed": "dosm"
+  },
+  {
+   "title": "Producer Price Index – Local Production, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/producer-price-index--local-production-oct2026",
+   "date": "2026-11-27",
+   "feed": "dosm"
+  },
+  {
+   "title": "Compendium of Environment Statistics, Malaysia",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/compendium-of-environment-statistics-malaysia2025",
+   "date": "2026-11-26",
+   "feed": "dosm"
+  },
+  {
+   "title": "Malaysia Digital Economy, 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/malaysia-digital-economy-2026",
+   "date": "2026-11-26",
+   "feed": "dosm"
+  },
+  {
+   "title": "Statistics on Women Empowerment and Malaysia Gender Gap Index (MGGI), 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/statistics-on-women-empowerment-and-malaysia-gender-gap-index-mggi-",
+   "date": "2026-11-26",
+   "feed": "dosm"
+  },
+  {
+   "title": "Regional Tourism Satellite Account Sabah, 2025",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/regional-tourism-satellite-account-sabah-2025",
+   "date": "2026-11-25",
+   "feed": "dosm"
+  },
+  {
+   "title": "Labour Market Review (LMR), Third Quarter 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/labour-market-review-lmr-q32026",
+   "date": "2026-11-25",
+   "feed": "dosm"
+  },
+  {
+   "title": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, September 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-economic-indicators-leading-coincident--lagging-indexes-sep2026",
+   "date": "2026-11-25",
+   "feed": "dosm"
+  },
+  {
+   "title": "Labour Productivity, Third Quarter 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/labour-productivity-q32026",
+   "date": "2026-11-24",
+   "feed": "dosm"
+  },
+  {
+   "title": "Monthly External Trade Statistics, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-oct2026",
+   "date": "2026-11-20",
+   "feed": "dosm"
+  },
+  {
+   "title": "Children Statistics, Malaysia, 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/children-statistics-malaysia-2025",
+   "date": "2026-11-20",
+   "feed": "dosm"
+  },
+  {
+   "title": "Bumiputera Statistics, 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/bumiputera-statistics-2026",
+   "date": "2026-11-19",
+   "feed": "dosm"
+  },
+  {
+   "title": "Marriage, Divorce and Rujuk, Malaysia, 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/marriage-divorce-and-rujuk-malaysia-2026",
+   "date": "2026-11-19",
+   "feed": "dosm"
+  },
+  {
+   "title": "Consumer Price Index, October 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/consumer-price-index-oct2026",
+   "date": "2026-11-19",
+   "feed": "dosm"
+  },
+  {
+   "title": "Malaysia’s 2026 GDP Growth On Track To Exceed 5% For Third Consecutive Year",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release/malaysias-2026-gdp-growth-on-track-to-exceed-5-for-third-consecutive-year",
+   "date": "2026-11-18",
+   "feed": "mof_en"
+  },
+  {
+   "title": "International Investment Position, Third Quarter 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/international-investment-position-q32026",
+   "date": "2026-11-18",
+   "feed": "dosm"
+  },
+  {
+   "title": "JBMKKS Establishes Independent Mediasas Board To Ensure Sound Governance And Oversight, Supporting Long-Term Sustainability",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release/jbmkks-establishes-independent-mediasas-board-to-ensure-sound-governance-and-oversight-supporting-long-term-sustainability",
+   "date": "2026-11-04",
+   "feed": "mof_en"
+  },
+  {
+   "title": "MADANI Government Secures RM5 Billion Repurposing of SSER Loan",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release/madani-government-secures-rm5-billion-repurposing-of-sser-loan",
+   "date": "2026-10-30",
+   "feed": "mof_en"
+  },
+  {
+   "title": "S&P Global Ratings Reaffirms Malaysia’s Sovereign Credit Ratings At ‘A-’; Outlook Stable",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release/s-p-global-ratings-reaffirms-malaysias-sovereign-credit-ratings-at-a-outlook-stable",
+   "date": "2026-09-29",
+   "feed": "mof_en"
+  },
+  {
+   "title": "Pre-Budget Statement 2027",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release/pre-budget-statement-2027",
+   "date": "2026-08-18",
+   "feed": "mof_en"
+  },
+  {
+   "title": "Malaysia Records Strongest Second-Quarter Growth Outside Pandemic Period Since 2014",
+   "url": "https://www.mof.gov.my/portal/en/news/press-release/malaysia-records-strongest-second-quarter-growth-outside-pandemic-period-since-2014",
+   "date": "2026-08-14",
+   "feed": "mof_en"
+  }
+ ]
+}

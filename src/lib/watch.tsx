@@ -3,6 +3,6 @@ const Ctx = createContext<{ list: string[]; toggle: (id: string) => void }>({ li
 export const useWatch = () => useContext(Ctx)
 export function WatchProvider({ children }: { children: ReactNode }) {
   const [list, setList] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem('mesid.watch') ?? '[]') } catch { return [] } })
-  useEffect(() => localStorage.setItem('mesid.watch', JSON.stringify(list)), [list])
+  useEffect(() => { try { localStorage.setItem('mesid.watch', JSON.stringify(list)) } catch { /* storage blocked: kept for this visit only */ } }, [list])
   return <Ctx.Provider value={{ list, toggle: id => setList(l => (l.includes(id) ? l.filter(x => x !== id) : [...l, id])) }}>{children}</Ctx.Provider>
 }

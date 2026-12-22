@@ -18,11 +18,11 @@ export default function MonFis() {
   const L = (key: string, label: string, series?: Series) => ({ key, label, series })
   return (
     <Page title="Monetary & Fiscal" kicker="Financial conditions and the government's fiscal position">
-      <h2 className="serif text-[16px] font-semibold text-navy">Monetary and financial conditions</h2>
+      <h2 className="section">Monetary and financial conditions</h2>
       <Grid cols={2}>
         <Awaiting what="BNM Overnight Policy Rate (OPR) decision history; MYR/SGD and MYR/CNY; government bond yields (MGS); household debt; banking-sector indicators" source="Bank Negara Malaysia (Open API / Monthly Statistical Bulletin)" how="The BNM API returned a Cloudflare challenge to the ingest host, so it was not used. Import BNM series as CSV (data/imports/) or run ingest from an allowed host." />
         <Panel title="Exchange rate: MYR per US$ (annual average)" series={[wb('PA.NUS.FCRF')]} timeframe note="Daily and cross rates (SGD, CNY) await BNM integration.">{from => <TimeChart from={from} lines={[L('fx', 'MYR per US$', wb('PA.NUS.FCRF'))]} />}</Panel>
-        <Panel title="Inflation: headline CPI (DOSM, monthly)" subtitle="y/y compares with the same month a year earlier; m/m with the previous month" series={[pick('dosm.cpi.yoy'), pick('dosm.cpi.mom')]} timeframe>{from => <TimeChart from={from || new Date().getFullYear() - 10} zero lines={[L('y', 'y/y %', pick('dosm.cpi.yoy')), L('m', 'm/m %', pick('dosm.cpi.mom'))]} />}</Panel>
+        <Panel title="Inflation: headline CPI (DOSM, monthly)" subtitle="y/y compares with the same month a year earlier; m/m with the previous month" series={[pick('dosm.cpi.yoy'), pick('dosm.cpi.mom')]} timeframe={10}>{from => <TimeChart from={from} zero lines={[L('y', 'y/y %', pick('dosm.cpi.yoy')), L('m', 'm/m %', pick('dosm.cpi.mom'))]} />}</Panel>
         <Panel title="Interest rates and inflation (annual)" series={[wb('FR.INR.LEND'), wb('FR.INR.RINR'), wb('FP.CPI.TOTL.ZG')]} timeframe>{from => <TimeChart from={from} zero lines={[L('l', 'Lending rate', wb('FR.INR.LEND')), L('r', 'Real interest rate', wb('FR.INR.RINR')), L('i', 'Inflation', wb('FP.CPI.TOTL.ZG'))]} />}</Panel>
         <Panel title="Credit, money and reserves" subtitle="% of GDP (reserves in US$ shown separately below)" series={[wb('FS.AST.PRVT.GD.ZS'), wb('FM.LBL.BMNY.GD.ZS'), wb('FI.RES.TOTL.CD')]} timeframe>{from => <TimeChart from={from} lines={[L('c', 'Domestic credit to private sector', wb('FS.AST.PRVT.GD.ZS')), L('b', 'Broad money', wb('FM.LBL.BMNY.GD.ZS'))]} />}</Panel>
         <Panel title="Foreign exchange reserves" series={[wb('FI.RES.TOTL.CD')]} timeframe>{from => <TimeChart from={from} unit="US$" kind="area" lines={[L('r', 'Total reserves incl. gold', wb('FI.RES.TOTL.CD'))]} />}</Panel>
@@ -32,7 +32,7 @@ export default function MonFis() {
         note={<><b>Correlation is not causation.</b> Co-movement may reflect common drivers, reverse causation, policy responses, or coincidence; annual data give few observations and structural breaks (e.g. 1997–98, 2008–09, 2020) can dominate. {rel?.r !== undefined && <span className="num">Pearson r = {rel.r.toFixed(2)} over n = {rel.pts.length} (no significance test is implied).</span>}</>}>
         {rel && rel.pts.length > 3 ? <Scatter_ pts={rel.pts} xLabel={xk} yLabel={`${yk}${lag ? ` (+${lag}y)` : ''}`} /> : <Awaiting compact what="Not enough overlapping observations for the selected pair" source="World Bank WDI" />}
       </Panel>
-      <h2 className="serif pt-2 text-[16px] font-semibold text-navy">Government fiscal position</h2>
+      <h2 className="section">Government fiscal position</h2>
       <Callout tone="warn" title="Definitions">World Bank figures describe the <b>central government</b> and may differ from MOF’s federal-government accounts (basis, coverage, classification). MOF Budget/Fiscal Outlook documents are the primary source and await manual or CSV integration.</Callout>
       <Grid cols={2}>
         <Panel title="Revenue, expense and balance (% of GDP)" series={[wb('GC.REV.XGRT.GD.ZS'), wb('GC.XPN.TOTL.GD.ZS'), wb('GC.NLD.TOTL.GD.ZS')]} timeframe>{from => <TimeChart from={from} zero lines={[L('r', 'Revenue excl. grants', wb('GC.REV.XGRT.GD.ZS')), L('e', 'Expense', wb('GC.XPN.TOTL.GD.ZS')), L('b', 'Net lending / (borrowing)', wb('GC.NLD.TOTL.GD.ZS'))]} />}</Panel>
