@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:57:34Z",
+ "generatedAt": "2026-12-23T10:14:20Z",
  "feeds": [
   {
    "id": "mof_en",
@@ -10,7 +10,7 @@
    "homepage": "https://www.mof.gov.my/portal/en/news/press-release",
    "url": "https://www.mof.gov.my/portal/en/news/press-release?format=feed&type=rss",
    "status": "connected",
-   "fetchedAt": "2026-12-22T12:57:29Z"
+   "fetchedAt": "2026-12-23T10:14:15Z"
   },
   {
    "id": "mof_ms",
@@ -21,7 +21,7 @@
    "homepage": "https://www.mof.gov.my/portal/ms/berita/siaran-media",
    "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media?format=feed&type=rss",
    "status": "connected",
-   "fetchedAt": "2026-12-22T12:57:30Z"
+   "fetchedAt": "2026-12-23T10:14:16Z"
   },
   {
    "id": "dosm",
@@ -32,7 +32,7 @@
    "homepage": "https://www.dosm.gov.my/portal-main/home",
    "url": "https://www.dosm.gov.my/portal-main/home",
    "status": "connected",
-   "fetchedAt": "2026-12-22T12:57:34Z"
+   "fetchedAt": "2026-12-23T10:14:20Z"
   },
   {
    "id": "bnm",
@@ -56,6 +56,30 @@
   }
  ],
  "items": [
+  {
+   "title": "Harga Runcit Petrol Dan Diesel Tanpa Subsidi Kekal, Kerajaan Madani Terus Komited Ringankan Beban Rakyat",
+   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/harga-runcit-petrol-dan-diesel-tanpa-subsidi-kekal-kerajaan-madani-terus-komited-ringankan-beban-rakyat",
+   "date": "2026-12-23",
+   "feed": "mof_ms"
+  },
+  {
+   "title": "Agriculture Census 2024 Special Report: Adoption of Agricultural Practices",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/agriculture-census--special-report-adoption-of-agricultural-practices",
+   "date": "2026-12-23",
+   "feed": "dosm"
+  },
+  {
+   "title": "Laporan Khas Banci Pertanian 2024 Milikan Wanita",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/laporan-khas-bp2024-milikan-wanita",
+   "date": "2026-12-23",
+   "feed": "dosm"
+  },
+  {
+   "title": "Laporan Khas Banci Pertanian 2024 Profil Generasi Tani",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/laporan-khas-bp2024-profil-generasi-tani",
+   "date": "2026-12-23",
+   "feed": "dosm"
+  },
   {
    "title": "Penghargaan Atas Amanah Sebagai Menteri Kewangan",
    "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/penghargaan-atas-amanah-sebagai-menteri-kewangan",
@@ -207,12 +231,6 @@
    "feed": "mof_ms"
   },
   {
-   "title": "Tinjauan Penarafan Kredit Malaysia Disemak Naik oleh Fitch Kepada Positif Buat Kali Pertama Dalam 18 Tahun, Seiring Kemajuan Ekonomi dan Fiskal",
-   "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media/fitch-semak-naik-tinjauan-penarafan-kredit-malaysia-02122026",
-   "date": "2026-12-02",
-   "feed": "mof_ms"
-  },
-  {
    "title": "Physical Supply and Use Table: Water Account 2016-2021",
    "url": "https://www.dosm.gov.my/portal-main/release-content/physical-supply-and-use-table-water-account-2021",
    "date": "2026-11-30",
@@ -315,28 +333,10 @@
    "feed": "dosm"
   },
   {
-   "title": "Marriage, Divorce and Rujuk, Malaysia, 2026",
-   "url": "https://www.dosm.gov.my/portal-main/release-content/marriage-divorce-and-rujuk-malaysia-2026",
-   "date": "2026-11-19",
-   "feed": "dosm"
-  },
-  {
-   "title": "Consumer Price Index, October 2026",
-   "url": "https://www.dosm.gov.my/portal-main/release-content/consumer-price-index-oct2026",
-   "date": "2026-11-19",
-   "feed": "dosm"
-  },
-  {
    "title": "Malaysia’s 2026 GDP Growth On Track To Exceed 5% For Third Consecutive Year",
    "url": "https://www.mof.gov.my/portal/en/news/press-release/malaysias-2026-gdp-growth-on-track-to-exceed-5-for-third-consecutive-year",
    "date": "2026-11-18",
    "feed": "mof_en"
-  },
-  {
-   "title": "International Investment Position, Third Quarter 2026",
-   "url": "https://www.dosm.gov.my/portal-main/release-content/international-investment-position-q32026",
-   "date": "2026-11-18",
-   "feed": "dosm"
   },
   {
    "title": "JBMKKS Establishes Independent Mediasas Board To Ensure Sound Governance And Oversight, Supporting Long-Term Sustainability",
