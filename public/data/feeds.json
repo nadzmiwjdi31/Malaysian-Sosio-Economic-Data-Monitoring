@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:39:31Z",
+ "generatedAt": "2026-12-25T10:42:21Z",
  "feeds": [
   {
    "id": "mof_en",
@@ -10,7 +10,7 @@
    "homepage": "https://www.mof.gov.my/portal/en/news/press-release",
    "url": "https://www.mof.gov.my/portal/en/news/press-release?format=feed&type=rss",
    "status": "connected",
-   "fetchedAt": "2026-12-24T10:39:27Z"
+   "fetchedAt": "2026-12-25T10:42:17Z"
   },
   {
    "id": "mof_ms",
@@ -21,7 +21,7 @@
    "homepage": "https://www.mof.gov.my/portal/ms/berita/siaran-media",
    "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media?format=feed&type=rss",
    "status": "connected",
-   "fetchedAt": "2026-12-24T10:39:28Z"
+   "fetchedAt": "2026-12-25T10:42:18Z"
   },
   {
    "id": "dosm",
@@ -32,7 +32,7 @@
    "homepage": "https://www.dosm.gov.my/portal-main/home",
    "url": "https://www.dosm.gov.my/portal-main/home",
    "status": "connected",
-   "fetchedAt": "2026-12-24T10:39:31Z"
+   "fetchedAt": "2026-12-25T10:42:21Z"
   },
   {
    "id": "bnm",
