@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T10:25:48Z",
+ "generatedAt": "2026-12-28T11:40:50Z",
  "feeds": [
   {
    "id": "mof_en",
@@ -10,7 +10,7 @@
    "homepage": "https://www.mof.gov.my/portal/en/news/press-release",
    "url": "https://www.mof.gov.my/portal/en/news/press-release?format=feed&type=rss",
    "status": "connected",
-   "fetchedAt": "2026-12-27T10:25:45Z"
+   "fetchedAt": "2026-12-28T11:40:45Z"
   },
   {
    "id": "mof_ms",
@@ -21,7 +21,7 @@
    "homepage": "https://www.mof.gov.my/portal/ms/berita/siaran-media",
    "url": "https://www.mof.gov.my/portal/ms/berita/siaran-media?format=feed&type=rss",
    "status": "connected",
-   "fetchedAt": "2026-12-27T10:25:46Z"
+   "fetchedAt": "2026-12-28T11:40:46Z"
   },
   {
    "id": "dosm",
@@ -32,7 +32,7 @@
    "homepage": "https://www.dosm.gov.my/portal-main/home",
    "url": "https://www.dosm.gov.my/portal-main/home",
    "status": "connected",
-   "fetchedAt": "2026-12-27T10:25:48Z"
+   "fetchedAt": "2026-12-28T11:40:50Z"
   },
   {
    "id": "bnm",
@@ -56,6 +56,24 @@
   }
  ],
  "items": [
+  {
+   "title": "Malaysia External Trade Indices, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/malaysia-external-trade-indices-nov2026",
+   "date": "2026-12-28",
+   "feed": "dosm"
+  },
+  {
+   "title": "Export Import Statistics by State, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/export-import-statistics-by-state-nov2026",
+   "date": "2026-12-28",
+   "feed": "dosm"
+  },
+  {
+   "title": "Producer Price Index – Local Production, November 2026",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/producer-price-index--local-production-nov2026",
+   "date": "2026-12-28",
+   "feed": "dosm"
+  },
   {
    "title": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, October 2026",
    "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-economic-indicators-leading-coincident--lagging-indexes-oct2026",
@@ -93,6 +111,12 @@
    "feed": "mof_ms"
   },
   {
+   "title": "Graduates Statistics 2025",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/graduates-statistics-2025",
+   "date": "2026-12-18",
+   "feed": "dosm"
+  },
+  {
    "title": "Monthly External Trade Statistics, November 2026",
    "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026",
    "date": "2026-12-18",
@@ -107,12 +131,6 @@
   {
    "title": "Malaysian Well-being Index, 2025",
    "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-well-being-index-2025",
-   "date": "2026-12-18",
-   "feed": "dosm"
-  },
-  {
-   "title": "Graduates Statistics 2025",
-   "url": "https://www.dosm.gov.my/portal-main/release-content/graduates-statistics-2025",
    "date": "2026-12-18",
    "feed": "dosm"
   },
@@ -312,24 +330,6 @@
    "title": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, September 2026",
    "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-economic-indicators-leading-coincident--lagging-indexes-sep2026",
    "date": "2026-11-25",
-   "feed": "dosm"
-  },
-  {
-   "title": "Labour Productivity, Third Quarter 2026",
-   "url": "https://www.dosm.gov.my/portal-main/release-content/labour-productivity-q32026",
-   "date": "2026-11-24",
-   "feed": "dosm"
-  },
-  {
-   "title": "Monthly External Trade Statistics, October 2026",
-   "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-oct2026",
-   "date": "2026-11-20",
-   "feed": "dosm"
-  },
-  {
-   "title": "Children Statistics, Malaysia, 2026",
-   "url": "https://www.dosm.gov.my/portal-main/release-content/children-statistics-malaysia-2025",
-   "date": "2026-11-20",
    "feed": "dosm"
   },
   {
