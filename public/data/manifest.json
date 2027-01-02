@@ -2,19 +2,19 @@
  "files": {
   "opendosm": {
    "path": "opendosm.json",
-   "generatedAt": "2027-01-01T11:15:04Z",
-   "series": 179
+   "generatedAt": "2027-01-02T10:32:58Z",
+   "series": 46
   },
   "worldbank": {
    "path": "worldbank.json",
-   "generatedAt": "2027-01-01T11:15:04Z",
+   "generatedAt": "2027-01-02T10:32:58Z",
    "series": 150
   }
  },
- "generatedAt": "2027-01-01T11:15:10Z",
+ "generatedAt": "2027-01-02T10:33:04Z",
  "feeds": {
   "path": "feeds.json",
-  "generatedAt": "2027-01-01T11:15:10Z",
+  "generatedAt": "2027-01-02T10:33:04Z",
   "items": 52
  }
 }
